@@ -1,0 +1,6 @@
+opencv-python
+pillow
+transformers
+torch
+timm
+streamlit
